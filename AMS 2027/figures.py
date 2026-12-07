@@ -1,6 +1,7 @@
 """
 Title: figures.py
-Author: Nathaniel Peyer
+Authors: Nathaniel Peyer
+         Ethan Palmisano
 Date: 06 December 2026
 
 
