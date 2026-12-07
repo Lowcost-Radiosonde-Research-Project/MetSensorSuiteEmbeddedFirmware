@@ -14454,6 +14454,28 @@
 				(justify bottom)
 			)
 		)
+		(property "Digikey Link" "https://www.digikey.com/en/products/detail/amphenol-icc-commercial-products/gsb1c4621ds1hr/21623859"
+			(at 31.75 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" "664-GSB1C4621DS1HRCT-ND"
+			(at 31.75 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "SH4"
 			(uuid "84daa7ae-7148-48a5-aa79-122110cdcac0")
 		)
@@ -27245,6 +27267,28 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 325.12 148.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" "https://www.digikey.com/en/products/detail/samtec-inc/SMA-J-P-H-ST-EM1/2602450"
+			(at 325.12 148.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" "SAM8857-ND"
 			(at 325.12 148.59 90)
 			(hide yes)
 			(show_name no)

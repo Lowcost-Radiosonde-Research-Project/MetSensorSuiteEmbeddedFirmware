@@ -749,7 +749,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "Outputs/",
+      "plot": "Outputs/StencilsV2/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
